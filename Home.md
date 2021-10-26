@@ -1,1 +1,1 @@
-Welcome to the restaurante wiki!
+Welcome to the restaurante wiki! 2
